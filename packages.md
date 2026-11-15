@@ -51,10 +51,10 @@ WASM 경로는 `parser/target/wasm32-unknown-unknown/release/hwpx_parser.wasm`�
 
 ## 변경 시작점
 
-- 추출·ZIP/XML·메모리 계약: [Rust 파서](parser/index.md).
-- 표 구조와 격자 배치: [표 구성과 격자](parser/tables.md).
-- 문서 서식 참조와 단위: [서식 해석](parser/styles.md).
-- 내장 바이너리 자원: [이미지 자원](parser/images.md).
+- 추출·ZIP/XML·메모리 계약: [Rust 파서](packages--parser).
+- 표 구조와 격자 배치: [표 구성과 격자](packages--parser--tables).
+- 문서 서식 참조와 단위: [서식 해석](packages--parser--styles).
+- 내장 바이너리 자원: [이미지 자원](packages--parser--images).
 - HTTP·worker 수명: [로컬 서버](applications--server).
 - 화면 표시 변경: [서식과 레이아웃](features--formatting).
 

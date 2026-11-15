@@ -10,7 +10,7 @@ HWPX Reader에는 브라우저 UI, 루프백 HTTP 서버, Qt 데스크톱 셸이
 | --------- | ---------------------------------------- | ------------------------------- |
 | 웹 뷰어   | 사용자 작업·화면 상태·원문/서식 표시     | [웹 뷰어](applications--web)               |
 | 로컬 서버 | 업로드·요청 검증·worker 실행·정적 자산   | [로컬 서버](applications--server)          |
-| Qt 셸     | 네이티브 메뉴·파일 선택·소유 서버·프로필 | [Qt 데스크톱](desktop/index.md) |
+| Qt 셸     | 네이티브 메뉴·파일 선택·소유 서버·프로필 | [Qt 데스크톱](applications--desktop) |
 
 `package.json`의 `npm run dev`는 개발용 Vite와 API를 실행한다. `npm start`는 빌드된 웹과 API를 함께 제공한다. `npm run desktop`은 `scripts/desktop.mjs`를 통해 네이티브 프로그램을 실행하고 그 프로그램이 자신의 Node 서버를 띄운다.
 
